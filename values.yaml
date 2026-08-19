@@ -3,7 +3,7 @@ falcosidekick:
 
   config:
     slack:
-      webhookurl: "https://hooks.slack.com/services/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"
+      webhookurl: "https://hooks.slack.com/services/web/hook/yash"
       minimumpriority: notice
       
     elasticsearch:

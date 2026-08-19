@@ -1,0 +1,11 @@
+falcosidekick:
+  enabled: true
+
+  config:
+    slack:
+      webhookurl: "https://hooks.slack.com/services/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"
+      minimumpriority: notice
+      
+    elasticsearch:
+      hostport: "http://elasticsearch.logging.svc.cluster.local:9200"
+      index: "falco-alerts"
